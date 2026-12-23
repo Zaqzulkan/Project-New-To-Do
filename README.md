@@ -17,4 +17,9 @@ npx webpack serve
 
 or `npx webpack` for a build in `dist`.
 
+## What I practiced
+
+- Webpack and modules
+- Saving objects in `localStorage` and getting them back
+
 Part of [The Odin Project](https://www.theodinproject.com/).
